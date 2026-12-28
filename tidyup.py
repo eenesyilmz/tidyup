@@ -693,6 +693,59 @@ def launchctl(*args: str) -> bool:
     return subprocess.run(["launchctl", *args], capture_output=True).returncode == 0
 
 
+LAUNCHER = """
+#include <spawn.h>
+#include <stdlib.h>
+#include <sys/wait.h>
+extern char **environ;
+int main(int argc, char **argv) {
+    char **args = calloc(argc + 2, sizeof(char *));
+    args[0] = PYTHON;
+    args[1] = SCRIPT;
+    for (int i = 1; i < argc; i++) args[i + 1] = argv[i];
+    pid_t child;
+    int status;
+    if (posix_spawn(&child, PYTHON, NULL, NULL, args, environ) != 0) return 127;
+    if (waitpid(child, &status, 0) < 0) return 1;
+    return WIFEXITED(status) ? WEXITSTATUS(status) : 1;
+}
+"""
+
+
+def launcher(script: Path) -> list[str]:
+    plain = [sys.executable, str(script)]
+    app = Path.home() / ".tidyup" / "tidyup.app"
+    binary = app / "Contents/MacOS/tidyup"
+    stamp = app.parent / "launcher.sha256"
+    wanted = hashlib.sha256("\n".join([LAUNCHER, *plain]).encode()).hexdigest()
+    if binary.exists() and stamp.exists() and stamp.read_text() == wanted:
+        return [str(binary)]
+    if subprocess.run(["xcode-select", "-p"], capture_output=True).returncode != 0:
+        return plain
+    binary.parent.mkdir(parents=True, exist_ok=True)
+    (app / "Contents/Info.plist").write_bytes(plistlib.dumps({
+        "CFBundleIdentifier": "com.tidyup.agent",
+        "CFBundleName": "tidyup",
+        "CFBundleExecutable": "tidyup",
+        "CFBundlePackageType": "APPL",
+        "LSUIElement": True,
+    }))
+    source = app.parent / "launcher.c"
+    source.write_text(LAUNCHER, encoding="utf-8")
+    defines = [
+        f"-D{name}={json.dumps(value, ensure_ascii=False)}"
+        for name, value in zip(("PYTHON", "SCRIPT"), plain)
+    ]
+    built = (
+        subprocess.run(["clang", "-O2", *defines, "-o", str(binary), str(source)], capture_output=True),
+        subprocess.run(["codesign", "--force", "--sign", "-", str(app)], capture_output=True),
+    )
+    if any(step.returncode != 0 for step in built):
+        return plain
+    stamp.write_text(wanted)
+    return [str(binary)]
+
+
 def start(folder: Path) -> None:
     label, plist = agent(folder)
     script = Path.home() / ".tidyup" / "tidyup.py"
@@ -704,7 +757,8 @@ def start(folder: Path) -> None:
     plist.parent.mkdir(parents=True, exist_ok=True)
     plist.write_bytes(plistlib.dumps({
         "Label": label,
-        "ProgramArguments": [sys.executable, str(script), "--auto", "--", str(folder)],
+        "ProgramArguments": [*launcher(script), "--auto", "--", str(folder)],
+        "AssociatedBundleIdentifiers": ["com.tidyup.agent"],
         "WatchPaths": [str(folder)],
         "StartInterval": 300,
         "RunAtLoad": True,

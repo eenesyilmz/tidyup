@@ -1,6 +1,7 @@
 import contextlib
 import io
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -114,6 +115,17 @@ class Background(Base):
             self.assertEqual(tidyup.managed_folders(), [self.folder])
             self.assertTrue(tidyup.stop(self.folder))
         self.assertEqual(tidyup.managed_folders(), [])
+
+
+class Launcher(Base):
+    def test_launcher_is_named_tidyup_and_runs_the_script(self):
+        script = self.make("echo.py", "import sys; print(sys.argv[1:])")
+        command = tidyup.launcher(script)
+        if len(command) != 1:
+            self.skipTest("no compiler")
+        self.assertEqual(Path(command[0]).name, "tidyup")
+        result = subprocess.run([*command, "a b"], capture_output=True, text=True)
+        self.assertEqual(result.stdout.strip(), "['a b']")
 
 
 class Duplicates(Base):
