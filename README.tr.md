@@ -10,6 +10,14 @@ Dağınık bir klasörü dosya türüne göre alt klasörlerle düzenler. Yalnı
 
 ## Kurulum
 
+Homebrew ile:
+
+```bash
+brew install eenesyilmz/tidyup/tidyup
+```
+
+pipx ile:
+
 ```bash
 pipx install git+https://github.com/eenesyilmz/tidyup.git
 ```
@@ -70,6 +78,8 @@ sonra otomatik yönetimi kapatıp tekrar aç: arka plan görevi bir kopya
 
 `tidyup --list` çalıştır, her klasörü `tidyup <klasör> --stop` ile kapat, sonra
 `pipx uninstall tidyup`. Ayarlar `~/.tidyup` içindedir.
+
+Homebrew ile kurduysan `brew uninstall tidyup` ile kaldır.
 
 ## Geliştirme
 

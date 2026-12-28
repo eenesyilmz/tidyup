@@ -10,6 +10,14 @@ Sorts a messy folder into subfolders by file type. macOS only.
 
 ## Install
 
+With Homebrew:
+
+```bash
+brew install eenesyilmz/tidyup/tidyup
+```
+
+With pipx:
+
 ```bash
 pipx install git+https://github.com/eenesyilmz/tidyup.git
 ```
@@ -68,6 +76,8 @@ automatic sorting off and on again: the background agent runs a copy.
 
 Run `tidyup --list`, stop each folder with `tidyup <folder> --stop`, then
 `pipx uninstall tidyup`. Settings live in `~/.tidyup`.
+
+Homebrew users uninstall with `brew uninstall tidyup`.
 
 ## Develop
 
