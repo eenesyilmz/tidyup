@@ -19,6 +19,8 @@ import tty
 import unicodedata
 from pathlib import Path
 
+__version__ = "0.2.2"
+
 RULES = {
     "Images": {".jpg", ".jpeg", ".png", ".gif", ".bmp", ".tiff", ".heic", ".webp"},
     "Documents": {".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".txt"},
@@ -1004,6 +1006,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         parser = argparse.ArgumentParser(prog="tidyup", description=__doc__)
+        parser.add_argument("--version", action="version", version=f"tidyup {__version__}")
         parser.add_argument("folder", nargs="?", default=".", help=t("h_folder"))
         action = parser.add_mutually_exclusive_group()
         action.add_argument("--move", action="store_true", help=t("h_move"))

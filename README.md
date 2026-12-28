@@ -3,6 +3,8 @@
 Organizes a messy folder into subfolders by file type. macOS only.
 [Türkçe](README.tr.md)
 
+![tidyup menu demo](docs/demo.svg)
+
 - Nothing moves until you say `y`.
 - Nothing is ever deleted or overwritten.
 - The last move can be undone.
@@ -45,6 +47,7 @@ your own rules, duplicates, managed folders and language
 | `tidyup --remove Books` | Remove your rule |
 | `tidyup --rules` | Show your rules |
 | `tidyup --lang` | Change language |
+| `tidyup --version` | Show the version |
 
 If the output is not a terminal, `tidyup <folder>` only prints a preview.
 

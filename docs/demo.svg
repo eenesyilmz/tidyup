@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="591" viewBox="0 0 620 591" font-family="Menlo, Consolas, monospace" font-size="14">
+<style>@keyframes f0{0.000%{visibility:visible}21.569%{visibility:hidden}}#f0{animation:f0 10.2s step-end infinite}@keyframes f1{0%{visibility:hidden}21.569%{visibility:visible}27.451%{visibility:hidden}}#f1{animation:f1 10.2s step-end infinite}@keyframes f2{0%{visibility:hidden}27.451%{visibility:visible}35.294%{visibility:hidden}}#f2{animation:f2 10.2s step-end infinite}@keyframes f3{0%{visibility:hidden}35.294%{visibility:visible}49.020%{visibility:hidden}}#f3{animation:f3 10.2s step-end infinite}@keyframes f4{0%{visibility:hidden}49.020%{visibility:visible}53.922%{visibility:hidden}}#f4{animation:f4 10.2s step-end infinite}@keyframes f5{0%{visibility:hidden}53.922%{visibility:visible}75.490%{visibility:hidden}}#f5{animation:f5 10.2s step-end infinite}@keyframes f6{0%{visibility:hidden}75.490%{visibility:visible}}#f6{animation:f6 10.2s step-end infinite}</style>
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<g id="f0" visibility="visible">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+</g>
+<g id="f1" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>    Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+</g>
+<g id="f2" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+</g>
+<g id="f3" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+<text x="16" y="486" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="505" fill="#e6edf3" xml:space="preserve"><tspan>Continue? [y/n]</tspan></text>
+</g>
+<g id="f4" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+<text x="16" y="486" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="505" fill="#e6edf3" xml:space="preserve"><tspan>Continue? [y/n] y</tspan></text>
+</g>
+<g id="f5" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Archives      </tspan><tspan fill="#7ee787">backup.zip</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Documents     </tspan><tspan fill="#7ee787">cv.docx</tspan></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>                </tspan><tspan fill="#7ee787">invoice.pdf</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Images        </tspan><tspan fill="#7ee787">holiday.jpg</tspan></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Screenshots   </tspan><tspan fill="#7ee787">Screenshot 1.png</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#6cb6ff">Videos        </tspan><tspan fill="#7ee787">clip.mp4</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying       </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 6, staying: 1.</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="372" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="391" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="410" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="429" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="448" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="467" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+<text x="16" y="486" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="505" fill="#e6edf3" xml:space="preserve"><tspan>Continue? [y/n] y</tspan></text>
+<text x="16" y="524" fill="#e6edf3" xml:space="preserve"><tspan fill="#7ee787">Files moved: 6</tspan></text>
+<text x="16" y="543" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="562" fill="#e6edf3" xml:space="preserve"><tspan>  Press Enter to continue</tspan></text>
+</g>
+<g id="f6" visibility="hidden">
+<text x="16" y="30" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="49" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">tidyup</tspan><tspan>  ·  ~/Downloads</tspan></text>
+<text x="16" y="68" fill="#e6edf3" xml:space="preserve"><tspan>  Status: </tspan><tspan opacity="0.55">○ not managed</tspan></text>
+<text x="16" y="87" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="106" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#e3b341">Staying   </tspan><tspan opacity="0.55">notes.xyz</tspan></text>
+<text x="16" y="125" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="144" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan font-weight="bold">To move: 0, staying: 1.</tspan></text>
+<text x="16" y="163" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="182" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan fill="#7ee787">❯</tspan><tspan> </tspan><tspan font-weight="bold">Move now</tspan></text>
+<text x="16" y="201" fill="#e6edf3" xml:space="preserve"><tspan>    Turn on automatic sorting</tspan></text>
+<text x="16" y="220" fill="#e6edf3" xml:space="preserve"><tspan>    Undo</tspan></text>
+<text x="16" y="239" fill="#e6edf3" xml:space="preserve"><tspan>    My rules</tspan></text>
+<text x="16" y="258" fill="#e6edf3" xml:space="preserve"><tspan>    Find duplicates</tspan></text>
+<text x="16" y="277" fill="#e6edf3" xml:space="preserve"><tspan>    Managed folders</tspan></text>
+<text x="16" y="296" fill="#e6edf3" xml:space="preserve"><tspan>    Language</tspan></text>
+<text x="16" y="315" fill="#e6edf3" xml:space="preserve"><tspan>    Quit</tspan></text>
+<text x="16" y="334" fill="#e6edf3" xml:space="preserve"></text>
+<text x="16" y="353" fill="#e6edf3" xml:space="preserve"><tspan>  </tspan><tspan opacity="0.55">↑/↓  Enter  q</tspan></text>
+</g>
+</svg>

@@ -139,6 +139,13 @@ class Duplicates(Base):
         self.assertEqual([[p.name for p in g] for g in groups], [["a.txt", "b.txt"]])
 
 
+class Version(Base):
+    def test_version_flag(self):
+        with self.assertRaises(SystemExit) as exit_info:
+            tidyup.main(["--version"])
+        self.assertEqual(exit_info.exception.code, 0)
+
+
 class Languages(unittest.TestCase):
     def test_every_language_is_complete(self):
         for code, table in tidyup.TEXT.items():

@@ -3,6 +3,8 @@
 Dağınık bir klasörü dosya türüne göre alt klasörlerle düzenler. Yalnızca macOS.
 [English](README.md)
 
+![tidyup menü gösterimi](docs/demo.svg)
+
 - Sen `y` demeden hiçbir dosya taşınmaz.
 - Hiçbir şey silinmez, üzerine yazılmaz.
 - Son taşıma geri alınabilir.
@@ -45,6 +47,7 @@ kendi kuralların, kopya bulma, yönetilen klasörler ve dil
 | `tidyup --remove Kitaplar` | Kuralını siler |
 | `tidyup --rules` | Kurallarını gösterir |
 | `tidyup --lang` | Dili değiştirir |
+| `tidyup --version` | Sürümü gösterir |
 
 Çıktı bir terminale gitmiyorsa `tidyup <klasör>` yalnızca önizleme yazar.
 
