@@ -1,6 +1,6 @@
 # tidyup
 
-Sorts a messy folder into subfolders by file type. macOS only.
+Organizes a messy folder into subfolders by file type. macOS only.
 [Türkçe](README.tr.md)
 
 - Nothing moves until you say `y`.
