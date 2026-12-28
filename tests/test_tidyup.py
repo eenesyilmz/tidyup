@@ -128,6 +128,38 @@ class Launcher(Base):
         self.assertEqual(result.stdout.strip(), "['a b']")
 
 
+class Delay(Base):
+    def run_at(self, now):
+        with mock.patch.object(tidyup.time, "time", return_value=now), mock.patch.object(tidyup, "notify"):
+            tidyup.auto(self.folder, wait=0, delay=3600)
+
+    def test_file_moves_only_after_waiting(self):
+        self.make("a.pdf")
+        os.utime(self.folder / "a.pdf", (0, 0))
+        self.run_at(1000)
+        self.run_at(4599)
+        self.assertEqual(self.files(), ["a.pdf"])
+        self.run_at(4600)
+        self.assertEqual(self.files(), ["Documents/a.pdf"])
+
+    def test_replaced_file_starts_over(self):
+        self.make("a.pdf")
+        self.run_at(1000)
+        self.make("new.tmp").replace(self.folder / "a.pdf")
+        self.run_at(4700)
+        self.assertEqual(self.files(), ["a.pdf"])
+
+    def test_delay_is_stored_and_cleared(self):
+        with mock.patch.object(tidyup, "launchctl", return_value=True):
+            tidyup.start(self.folder, 86400)
+            self.assertEqual(tidyup.delay_of(self.folder), 86400)
+            self.assertEqual(tidyup.managed_folders(), [self.folder])
+            self.make("a.pdf")
+            self.run_at(1000)
+            tidyup.stop(self.folder)
+        self.assertFalse(tidyup.seen_path(self.folder).exists())
+
+
 class Duplicates(Base):
     def test_finds_same_content_only(self):
         self.make("a.txt", "same")

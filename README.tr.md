@@ -70,7 +70,9 @@ alt klasörler ve tanınmayan türler yerinde kalır.
 
 Menüden açınca listedeki dosyalar taşınır, ardından bir `launchd` görevi
 kaydedilir; böylece terminal kapalıyken de yeni dosyalar yerine gider. Taşıma
-olunca bildirim alırsın. Ev klasörünü, disk kökünü ve git depolarını yönetmeyi
+olunca bildirim alırsın. Açarken yeni dosyaların ne zaman taşınacağını seçersin:
+hemen, ya da tidyup dosyayı ilk gördükten 1 saat, 1 gün veya 1 hafta sonra.
+Değiştirmek için otomatik yönetimi kapatıp tekrar aç. Ev klasörünü, disk kökünü ve git depolarını yönetmeyi
 reddeder.
 
 Hatalar `~/Library/Logs/tidyup.log` dosyasına yazılır. tidyup'ı güncelledikten

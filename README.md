@@ -70,7 +70,9 @@ stay where they are.
 
 Turning it on from the menu moves the listed files and then registers a
 `launchd` agent, so new files are sorted even with the terminal closed. You get
-a notification. It refuses your home folder, the disk root and git repositories.
+a notification. When turning it on you choose when new files move: right away,
+or after 1 hour, 1 day or 1 week, counted from when tidyup first sees them.
+To change it, turn automatic sorting off and on again. It refuses your home folder, the disk root and git repositories.
 
 Errors are written to `~/Library/Logs/tidyup.log`. After upgrading tidyup, turn
 automatic sorting off and on again: the background agent runs a copy.

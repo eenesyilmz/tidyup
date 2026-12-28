@@ -19,7 +19,7 @@ import tty
 import unicodedata
 from pathlib import Path
 
-__version__ = "0.2.2"
+__version__ = "0.3.0"
 
 RULES = {
     "Images": {".jpg", ".jpeg", ".png", ".gif", ".bmp", ".tiff", ".heic", ".webp"},
@@ -34,6 +34,7 @@ SCREENSHOT_PREFIXES = (
     "bildschirmfoto", "capture d’écran", "capture d'écran", "captura de pantalla",
 )
 LOG_NAME = ".tidyup-log.json"
+DELAYS = (0, 3600, 86400, 604800)
 
 
 TEXT = {
@@ -103,6 +104,12 @@ TEXT = {
         "h_remove": "remove one of your rules",
         "h_rules": "show your rules",
         "h_dupes": "find identical files",
+        "wait_ask": "When should new files move?",
+        "wait_0": "Right away",
+        "wait_3600": "After 1 hour",
+        "wait_86400": "After 1 day",
+        "wait_604800": "After 1 week",
+        "ask_start_later": "Listed files move now, new files: {delay}. Turn it on?",
     },
     "tr": {
         "name": "Türkçe",
@@ -170,6 +177,12 @@ TEXT = {
         "h_remove": "kendi kuralını siler",
         "h_rules": "kurallarını gösterir",
         "h_dupes": "aynı içerikli dosyaları bulur",
+        "wait_ask": "Yeni dosyalar ne zaman taşınsın?",
+        "wait_0": "Hemen",
+        "wait_3600": "1 saat sonra",
+        "wait_86400": "1 gün sonra",
+        "wait_604800": "1 hafta sonra",
+        "ask_start_later": "Listedekiler şimdi taşınacak, yeni dosyalar: {delay}. Açılsın mı?",
     },
     "de": {
         "name": "Deutsch",
@@ -237,6 +250,12 @@ TEXT = {
         "h_remove": "eigene Regel entfernen",
         "h_rules": "eigene Regeln anzeigen",
         "h_dupes": "identische Dateien suchen",
+        "wait_ask": "Wann sollen neue Dateien verschoben werden?",
+        "wait_0": "Sofort",
+        "wait_3600": "Nach 1 Stunde",
+        "wait_86400": "Nach 1 Tag",
+        "wait_604800": "Nach 1 Woche",
+        "ask_start_later": "Die aufgelisteten Dateien werden jetzt verschoben, neue: {delay}. Einschalten?",
     },
     "fr": {
         "name": "Français",
@@ -304,6 +323,12 @@ TEXT = {
         "h_remove": "supprimer une règle",
         "h_rules": "afficher vos règles",
         "h_dupes": "chercher les fichiers identiques",
+        "wait_ask": "Quand déplacer les nouveaux fichiers ?",
+        "wait_0": "Tout de suite",
+        "wait_3600": "Après 1 heure",
+        "wait_86400": "Après 1 jour",
+        "wait_604800": "Après 1 semaine",
+        "ask_start_later": "Les fichiers listés sont déplacés maintenant, les nouveaux : {delay}. Activer ?",
     },
     "es": {
         "name": "Español",
@@ -371,6 +396,12 @@ TEXT = {
         "h_remove": "eliminar una regla propia",
         "h_rules": "mostrar tus reglas",
         "h_dupes": "buscar archivos idénticos",
+        "wait_ask": "¿Cuándo mover los archivos nuevos?",
+        "wait_0": "Enseguida",
+        "wait_3600": "Tras 1 hora",
+        "wait_86400": "Tras 1 día",
+        "wait_604800": "Tras 1 semana",
+        "ask_start_later": "Los archivos listados se mueven ahora, los nuevos: {delay}. ¿Activar?",
     },
 }
 lang = "en"
@@ -714,6 +745,36 @@ int main(int argc, char **argv) {
 """
 
 
+def seen_path(folder: Path) -> Path:
+    return Path.home() / ".tidyup" / "seen" / f"{agent(folder)[0]}.json"
+
+
+def waited_enough(folder: Path, names: list[str], delay: int) -> set[str]:
+    path = seen_path(folder)
+    try:
+        old = dict(json.loads(path.read_text(encoding="utf-8")))
+    except (OSError, ValueError, TypeError):
+        old = {}
+    now = time.time()
+    new = {}
+    for name in names:
+        inode = (folder / name).stat().st_ino
+        entry = old.get(name)
+        new[name] = entry if entry and entry[0] == inode else [inode, now]
+    if new != old:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(new, ensure_ascii=False), encoding="utf-8")
+    return {name for name, (_, first) in new.items() if now - first >= delay}
+
+
+def delay_of(folder: Path) -> int:
+    try:
+        args = plistlib.loads(agent(folder)[1].read_bytes())["ProgramArguments"]
+        return int(args[args.index("--delay") + 1])
+    except (OSError, ValueError, KeyError, IndexError):
+        return 0
+
+
 def launcher(script: Path) -> list[str]:
     plain = [sys.executable, str(script)]
     app = Path.home() / ".tidyup" / "tidyup.app"
@@ -748,7 +809,7 @@ def launcher(script: Path) -> list[str]:
     return [str(binary)]
 
 
-def start(folder: Path) -> None:
+def start(folder: Path, delay: int = 0) -> None:
     label, plist = agent(folder)
     script = Path.home() / ".tidyup" / "tidyup.py"
     script.parent.mkdir(exist_ok=True)
@@ -759,7 +820,7 @@ def start(folder: Path) -> None:
     plist.parent.mkdir(parents=True, exist_ok=True)
     plist.write_bytes(plistlib.dumps({
         "Label": label,
-        "ProgramArguments": [*launcher(script), "--auto", "--", str(folder)],
+        "ProgramArguments": [*launcher(script), "--auto", "--delay", str(delay), "--", str(folder)],
         "AssociatedBundleIdentifiers": ["com.tidyup.agent"],
         "WatchPaths": [str(folder)],
         "StartInterval": 300,
@@ -773,6 +834,7 @@ def start(folder: Path) -> None:
 
 def stop(folder: Path) -> bool:
     label, plist = agent(folder)
+    seen_path(folder).unlink(missing_ok=True)
     if not plist.exists():
         return False
     launchctl("bootout", f"gui/{os.getuid()}/{label}")
@@ -807,14 +869,21 @@ def notify(message: str) -> None:
     )
 
 
-def auto(folder: Path, wait: float = 5.0) -> int:
+def auto(folder: Path, wait: float = 5.0, delay: int = 0) -> int:
     def snapshot() -> dict[str, tuple[int, int]]:
+        names = [
+            name
+            for group in plan(folder)[0].values()
+            for name in group
+            if not (folder / (name + ".part")).exists()
+        ]
+        if delay:
+            due = waited_enough(folder, names, delay)
+            names = [name for name in names if name in due]
         seen = {}
-        for names in plan(folder)[0].values():
-            for name in names:
-                if not (folder / (name + ".part")).exists():
-                    info = (folder / name).stat()
-                    seen[name] = (info.st_size, info.st_mtime_ns)
+        for name in names:
+            info = (folder / name).stat()
+            seen[name] = (info.st_size, info.st_mtime_ns)
         return seen
 
     failed = 0
@@ -885,14 +954,21 @@ def enable(folder: Path) -> bool:
     if folder in (Path.home().resolve(), Path(folder.anchor)) or (folder / ".git").exists():
         print(color(t("unsafe"), YELLOW))
         return False
-    if not confirm(t("ask_start")):
+    chosen = pick(lambda: print(f"\n  {t('wait_ask')}"), [t(f"wait_{d}") for d in DELAYS])
+    if chosen is None:
+        print(t("untouched"))
+        return False
+    delay = DELAYS[chosen]
+    question = t("ask_start_later", delay=t(f"wait_{delay}")) if delay else t("ask_start")
+    print()
+    if not confirm(question):
         print(t("untouched"))
         return False
     with locked(folder):
         moves = plan(folder)[0]
         if moves:
             move(folder, moves)
-    start(folder)
+    start(folder, delay)
     print(color(t("started"), GREEN))
     return True
 
@@ -959,9 +1035,14 @@ def menu(folder: Path) -> int:
         moves, skipped = plan(folder)
         on = managed(folder)
 
+        delay = delay_of(folder) if on else 0
+
         def header() -> None:
             print(f"\n  {color('tidyup', BOLD)}  ·  {clean(str(folder))}")
-            print(f"  {t('status')}: {color(t('on'), GREEN) if on else color(t('off'), DIM)}\n")
+            state = color(t("on"), GREEN) if on else color(t("off"), DIM)
+            if delay:
+                state += f" · {t(f'wait_{delay}')}"
+            print(f"  {t('status')}: {state}\n")
             show(moves, skipped, limit=8)
 
         actions = ["move", "toggle", "back", "rules", "dupes", "folders", "lang", "quit"]
@@ -1019,6 +1100,7 @@ def main(argv: list[str] | None = None) -> int:
         action.add_argument("--add", nargs="+", metavar=("FOLDER", "EXT"), help=t("h_add"))
         action.add_argument("--remove", metavar="FOLDER", help=t("h_remove"))
         action.add_argument("--auto", action="store_true", help=argparse.SUPPRESS)
+        parser.add_argument("--delay", type=int, default=0, help=argparse.SUPPRESS)
         args = parser.parse_args(argv)
         folder = Path(args.folder).expanduser().resolve()
 
@@ -1042,7 +1124,7 @@ def main(argv: list[str] | None = None) -> int:
             print(t("stopped") if stop(folder) else t("not_managed"))
             return 0
         if args.auto:
-            return auto(folder)
+            return auto(folder, delay=args.delay)
         if args.back:
             return undo(folder)
         if args.move:
