@@ -1,6 +1,6 @@
 # tidyup
 
-Dağınık bir klasörü dosya türüne göre alt klasörlere ayırır. Yalnızca macOS.
+Dağınık bir klasörü dosya türüne göre alt klasörlerle düzenler. Yalnızca macOS.
 [English](README.md)
 
 - Sen `y` demeden hiçbir dosya taşınmaz.
